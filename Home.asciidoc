@@ -1,1 +1,1 @@
-Welcome to the UnityCsReference wiki!
+Welcome to the https://github.com/Cristie/UnityCsReference[UnityCsReference] Wiki.
